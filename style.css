@@ -1,0 +1,531 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Hind Siliguri',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fffaf4;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:30px;
+}
+
+.nav-link{
+    font-weight:600;
+    color:#333 !important;
+    margin-left:20px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#d62828 !important;
+}
+
+/* Hero */
+
+.hero{
+    padding:100px 0;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+    line-height:1.3;
+}
+
+.hero p{
+    margin:25px 0;
+    font-size:18px;
+    color:#555;
+}
+
+.hero img{
+    border-radius:20px;
+    transition:.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+/* Button */
+
+.btn-danger{
+    background:#d62828;
+    border:none;
+    padding:14px 35px;
+    font-weight:bold;
+    border-radius:50px;
+    transition:.4s;
+}
+
+.btn-danger:hover{
+    background:#a30f0f;
+    transform:translateY(-5px);
+}
+
+/* Feature */
+
+.feature-icon{
+    font-size:60px;
+    color:#d62828;
+    margin-bottom:20px;
+}
+
+.bg-light{
+    background:#fff3e8 !important;
+}
+
+/* About */
+
+#about h2{
+    font-size:40px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+#about p{
+    line-height:1.9;
+}
+
+/* Product */
+
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s;
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.card-body{
+    padding:25px;
+}
+
+.card h4{
+    font-weight:700;
+}
+
+.card h5{
+    color:#d62828;
+    margin:15px 0;
+}
+
+/* Review */
+
+#review .card{
+    border-radius:15px;
+}
+
+/* Contact */
+
+.contact{
+    background:#d62828;
+    color:#fff;
+    padding:80px 0;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:18px;
+}
+
+.btn-success{
+    padding:15px 40px;
+    border-radius:50px;
+    font-size:18px;
+    transition:.4s;
+}
+
+.btn-success:hover{
+    transform:scale(1.08);
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+/* Animation */
+
+.hero h1,
+.hero p,
+.hero .btn{
+    animation:slideLeft 1s;
+}
+
+.hero img{
+    animation:slideRight 1.2s;
+}
+
+@keyframes slideLeft{
+
+    from{
+        opacity:0;
+        transform:translateX(-80px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+@keyframes slideRight{
+
+    from{
+        opacity:0;
+        transform:translateX(80px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.hero{
+text-align:center;
+padding:60px 0;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero img{
+margin-top:40px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:30px;
+}
+
+#about{
+text-align:center;
+}
+
+#about img{
+margin-bottom:30px;
+}
+
+.nav-link{
+margin-left:0;
+padding:10px 0;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero h1{
+font-size:26px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.btn-danger,
+.btn-success{
+width:100%;
+}
+
+.card img{
+height:220px;
+}
+
+}
+.py-5{
+    padding-top:80px !important;
+    padding-bottom:80px !important;
+}
+
+.col-md-4{
+    padding:20px;
+}
+
+.col-md-4 h4{
+    margin-top:20px;
+    margin-bottom:10px;
+    font-size:30px;
+    font-weight:700;
+}
+
+.col-md-4 p{
+    font-size:18px;
+    line-height:1.8;
+}
+/*==================================
+ Feature Section
+==================================*/
+
+.bg-light{
+    background:#fff5eb !important;
+}
+
+.feature-box{
+    background:#fff;
+    padding:40px 30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.4s;
+    height:100%;
+}
+
+.feature-box:hover{
+    transform:translateY(-12px);
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+}
+
+.feature-icon{
+    font-size:65px;
+    color:#d62828;
+    margin-bottom:20px;
+    transition:.4s;
+}
+
+.feature-box:hover .feature-icon{
+    transform:rotate(10deg) scale(1.1);
+}
+
+.feature-box h4{
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.feature-box p{
+    color:#666;
+    line-height:1.8;
+    font-size:17px;
+}
+
+
+/*==================================
+ About Section
+==================================*/
+
+#about{
+    background:#fff;
+}
+
+#about img{
+    border-radius:25px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+    transition:.5s;
+}
+
+#about img:hover{
+    transform:scale(1.03);
+}
+
+#about h2{
+    font-size:48px;
+    font-weight:800;
+    color:#222;
+    margin-bottom:25px;
+}
+
+#about p{
+    font-size:18px;
+    line-height:2;
+    color:#555;
+}
+
+
+/*==================================
+ Product Section
+==================================*/
+
+#products{
+    background:#fff8ef;
+}
+
+#products h2{
+    font-size:48px;
+    font-weight:800;
+    margin-bottom:60px;
+    color:#222;
+}
+
+.card{
+
+    border:none;
+    border-radius:22px;
+    overflow:hidden;
+    transition:.5s;
+    background:#fff;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+    transform:translateY(-15px);
+
+}
+
+.card img{
+
+    height:280px;
+    width:100%;
+    object-fit:cover;
+    transition:.5s;
+
+}
+
+.card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.card-body{
+
+    padding:28px;
+
+}
+
+.card h4{
+
+    font-size:30px;
+    font-weight:700;
+    margin-bottom:12px;
+
+}
+
+.card p{
+
+    color:#666;
+    line-height:1.8;
+    margin-bottom:12px;
+
+}
+
+.card h5{
+
+    color:#d62828;
+    font-size:28px;
+    font-weight:700;
+    margin-bottom:20px;
+
+}
+
+.card .btn{
+
+    width:100%;
+
+}
+<!-- Features -->
+
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Feature 1 -->
+            <div class="col-md-4">
+
+                <div class="feature-box">
+
+                    <i class="bi bi-award feature-icon"></i>
+
+                    <h4>১০০% খাঁটি</h4>
+
+                    <p>
+                        আমাদের প্রতিটি মসলা সম্পূর্ণ খাঁটি, প্রাকৃতিক এবং
+                        কোনো কৃত্রিম রং বা ক্ষতিকর উপাদান ছাড়াই প্রস্তুত।
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-md-4">
+
+                <div class="feature-box">
+
+                    <i class="bi bi-truck feature-icon"></i>
+
+                    <h4>সারা দেশে ডেলিভারি</h4>
+
+                    <p>
+                        বাংলাদেশের যেকোনো জায়গায় দ্রুত এবং নিরাপদ হোম
+                        ডেলিভারি সুবিধা।
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-md-4">
+
+                <div class="feature-box">
+
+                    <i class="bi bi-heart feature-icon"></i>
+
+                    <h4>স্বাস্থ্যসম্মত</h4>
+
+                    <p>
+                        পরিবারের সুস্বাস্থ্যের কথা চিন্তা করে স্বাস্থ্যসম্মত
+                        পরিবেশে তৈরি করা হয়।
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
